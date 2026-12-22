@@ -21,16 +21,16 @@ export function stage(f: number): Stage {
       C([1.1,0,7.3], [[0,'walk','worried'],[W('mud','horses')-2,'shrug','surprised']], {gaze:[-1,0.5,5]});
       break;
     case 'engineer':
-      E([-0.8,0,7.1], [[0,'think','worried'],[W('engineer','stepped')-2,'present','proud'],[W('engineer','lift')-2,'point','happy']], {gaze:'cam'});
-      C([1.1,0,7.4], [[0,'idle','smug'],[W('engineer','laughed')-2,'talk','smug'],[W('engineer','crazy')-2,'shrug','worried']]);
+      E([-2.0,0,7.1], [[0,'think','worried'],[W('engineer','stepped')-2,'present','proud'],[W('engineer','lift')-2,'point','happy']], {gaze:'cam'});
+      C([2.0,0,7.4], [[0,'idle','smug'],[W('engineer','laughed')-2,'talk','smug'],[W('engineer','crazy')-2,'shrug','worried']]);
       break;
     case 'crew':
       E([-0.8,0,7.1], [[0,'present','proud'],[W('crew','whistle')-2,'point','happy']], {gaze:[0,1,4]});
       for (let i=0;i<5;i++) C([-2.8+i*1.35,0,9.2], [[0,'idle','neutral'],[W('crew','screw')-2,'present','proud']]);
       break;
     case 'glass':
-      E([-0.8,0,7.1], [[0,'present','happy'],[W('glass','water')-2,'point','proud']], {gaze:'cam'});
-      C([1.2,0,7.3], [[0,'idle','neutral'],[W('glass','evenly')-2,'present','happy']]);
+      E([-2.0,0,7.1], [[0,'present','happy'],[W('glass','water')-2,'point','proud']], {gaze:'cam'});
+      C([2.0,0,7.3], [[0,'idle','neutral'],[W('glass','evenly')-2,'present','happy']]);
       break;
     case 'lift':
       E([-0.9,0,7.1], [[0,'idle','worried'],[W('lift','higher')-2,'cheer','happy']], {gaze:'cam'});
